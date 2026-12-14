@@ -45,14 +45,5 @@ Each project includes:
 
 ---
 
-## 📬 Contact Me
-
-If you'd like to connect, collaborate, or give feedback — feel free to reach out:
-
-- 💼 [LinkedIn – Amr Khaled](https://www.linkedin.com/in/amr-khaleddd/)  
-- 📧 Email: amrkhaled.gm@gmail.com  
-
----
-
 **Keywords:** Natural Language Processing, NLP, Machine Learning, Transformer Models, Hugging Face, BERT, T5, spaCy, Sentiment Analysis, Text Summarization, Question Answering, Named Entity Recognition, Semantic Search, Chatbot, Translation Bot
 
